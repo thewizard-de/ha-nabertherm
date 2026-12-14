@@ -43,5 +43,54 @@
         }
       }
     }
+  },
+  "entity": {
+    "sensor": {
+      "ist_temperatur": {
+        "name": "Ist-Temperatur"
+      },
+      "soll_temperatur": {
+        "name": "Soll-Temperatur"
+      },
+      "segment_zieltemperatur": {
+        "name": "Segment-Zieltemperatur"
+      },
+      "heizleistung": {
+        "name": "Heizleistung"
+      },
+      "status_code": {
+        "name": "Status-Code"
+      },
+      "programm": {
+        "name": "Programm"
+      },
+      "programmnummer": {
+        "name": "Programmnummer"
+      },
+      "aktives_segment": {
+        "name": "Aktives Segment"
+      },
+      "segmente_gesamt": {
+        "name": "Segmente gesamt"
+      },
+      "restlaufzeit": {
+        "name": "Restlaufzeit"
+      },
+      "laufzeit": {
+        "name": "Laufzeit"
+      },
+      "restzeit_segment": {
+        "name": "Restzeit Segment"
+      },
+      "fehlercode": {
+        "name": "Fehlercode"
+      },
+      "hoechste_warnung": {
+        "name": "Höchste Warnung"
+      },
+      "letzte_aktualisierung": {
+        "name": "Letzte Aktualisierung"
+      }
+    }
   }
 }

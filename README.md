@@ -54,6 +54,9 @@ Segmente gesamt, Rest-/Laufzeiten (Minuten), Segment-Zieltemperatur, Fehlercode,
 Dazu als Diagnose **Letzte Aktualisierung** (Zeitpunkt des letzten Controller-Uploads). Sie
 bleibt auch bei veralteten Daten sichtbar und zeigt, seit wann der Controller nichts mehr liefert.
 
+Die Oberfläche (Einrichtung, Optionen, Sensornamen) ist auf **Englisch** und **Deutsch**
+verfügbar. Sie folgt der Sprache von Home Assistant; alle anderen Sprachen fallen auf Englisch zurück.
+
 Ändert sich das MyNabertherm-Passwort, fordert Home Assistant über **Erneut authentifizieren**
 das neue Passwort an; die Integration muss nicht neu eingerichtet werden.
 

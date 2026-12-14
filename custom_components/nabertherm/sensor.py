@@ -25,7 +25,7 @@ from .coordinator import NaberthermCoordinator
 SENSORS: tuple[SensorEntityDescription, ...] = (
     SensorEntityDescription(
         key="LeadingZoneProcessTemperature",
-        name="Ist-Temperatur",
+        translation_key="ist_temperatur",
         native_unit_of_measurement=UnitOfTemperature.CELSIUS,
         device_class=SensorDeviceClass.TEMPERATURE,
         state_class=SensorStateClass.MEASUREMENT,
@@ -33,7 +33,7 @@ SENSORS: tuple[SensorEntityDescription, ...] = (
     ),
     SensorEntityDescription(
         key="ActSetPoint",
-        name="Soll-Temperatur",
+        translation_key="soll_temperatur",
         native_unit_of_measurement=UnitOfTemperature.CELSIUS,
         device_class=SensorDeviceClass.TEMPERATURE,
         state_class=SensorStateClass.MEASUREMENT,
@@ -41,49 +41,49 @@ SENSORS: tuple[SensorEntityDescription, ...] = (
     ),
     SensorEntityDescription(
         key="ActSegmentEndTemp",
-        name="Segment-Zieltemperatur",
+        translation_key="segment_zieltemperatur",
         native_unit_of_measurement=UnitOfTemperature.CELSIUS,
         device_class=SensorDeviceClass.TEMPERATURE,
     ),
     SensorEntityDescription(
         key="LeadingZoneProcessPower",
-        name="Heizleistung",
+        translation_key="heizleistung",
         native_unit_of_measurement="%",
         state_class=SensorStateClass.MEASUREMENT,
         suggested_display_precision=0,
     ),
-    SensorEntityDescription(key="ProcessState", name="Status-Code"),
-    SensorEntityDescription(key="ActProgName", name="Programm"),
-    SensorEntityDescription(key="ProgramNumber", name="Programmnummer"),
-    SensorEntityDescription(key="ActSegment", name="Aktives Segment"),
-    SensorEntityDescription(key="ActProgNumSegment", name="Segmente gesamt"),
+    SensorEntityDescription(key="ProcessState", translation_key="status_code"),
+    SensorEntityDescription(key="ActProgName", translation_key="programm"),
+    SensorEntityDescription(key="ProgramNumber", translation_key="programmnummer"),
+    SensorEntityDescription(key="ActSegment", translation_key="aktives_segment"),
+    SensorEntityDescription(key="ActProgNumSegment", translation_key="segmente_gesamt"),
     SensorEntityDescription(
         key="RemainingRunTime",
-        name="Restlaufzeit",
+        translation_key="restlaufzeit",
         native_unit_of_measurement=UnitOfTime.MINUTES,
         device_class=SensorDeviceClass.DURATION,
     ),
     SensorEntityDescription(
         key="ProcessRunTime",
-        name="Laufzeit",
+        translation_key="laufzeit",
         native_unit_of_measurement=UnitOfTime.MINUTES,
         device_class=SensorDeviceClass.DURATION,
     ),
     SensorEntityDescription(
         key="RemainingSegmentTime",
-        name="Restzeit Segment",
+        translation_key="restzeit_segment",
         native_unit_of_measurement=UnitOfTime.MINUTES,
         device_class=SensorDeviceClass.DURATION,
     ),
-    SensorEntityDescription(key="ErrorCode", name="Fehlercode"),
-    SensorEntityDescription(key="HighestPendingWarning", name="Höchste Warnung"),
+    SensorEntityDescription(key="ErrorCode", translation_key="fehlercode"),
+    SensorEntityDescription(key="HighestPendingWarning", translation_key="hoechste_warnung"),
 )
 
 # Zeitpunkt des letzten Controller-Uploads (Top-Level-Feld timeStamp des Snapshots).
 # Zeigt, ob die Werte aktuell sind: Ist der Controller offline, bleibt der Zeitpunkt stehen.
 TIMESTAMP_SENSOR = SensorEntityDescription(
     key="timeStamp",
-    name="Letzte Aktualisierung",
+    translation_key="letzte_aktualisierung",
     device_class=SensorDeviceClass.TIMESTAMP,
     entity_category=EntityCategory.DIAGNOSTIC,
 )
